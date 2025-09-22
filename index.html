@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pulse — Your Wearable AI Agent</title>
+  <meta name="description" content="Pulse is a privacy-first wearable AI agent that understands your world and helps you act on it—hands‑free." />
+  <meta property="og:title" content="Pulse — Your Wearable AI Agent" />
+  <meta property="og:description" content="A simple demo landing page for a wearable agent. Built for GitHub Pages." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/000/fff&text=Pulse+Wearable+Agent" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind via CDN for quick demo; fine for GitHub Pages. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --glass: rgba(255,255,255,0.08); }
+    html, body { height: 100%; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    .glass { background: var(--glass); backdrop-filter: blur(8px); }
+    .fade-in { animation: fade 1s ease forwards; opacity: 0; }
+    @keyframes fade { to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-slate-950/70 backdrop-blur border-b border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#" class="flex items-center gap-2">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" class="drop-shadow"><circle cx="12" cy="12" r="10" class="fill-cyan-500"/><path d="M12 6v6l4 2" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="font-extrabold tracking-tight">Pulse</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#features" class="hover:text-cyan-300">Features</a>
+          <a href="#how" class="hover:text-cyan-300">How it works</a>
+          <a href="#demo" class="hover:text-cyan-300">Demo</a>
+          <a href="#faq" class="hover:text-cyan-300">FAQ</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <a href="#waitlist" class="rounded-xl bg-cyan-500 px-4 py-2 font-semibold text-slate-900 hover:bg-cyan-400 transition">Join waitlist</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <div class="absolute -top-40 left-1/2 h-[600px] w-[1000px] -translate-x-1/2 rounded-full bg-cyan-500/30 blur-3xl"></div>
+    </div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6 fade-in" style="transform: translateY(8px)">
+          <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+            Meet <span class="text-cyan-400">Pulse</span>, your wearable AI agent
+          </h1>
+          <p class="text-slate-300 text-lg md:text-xl/relaxed">
+            Pulse listens, understands, and acts—hands‑free. Capture ideas, set reminders, and get answers in the flow of life.
+          </p>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="#demo" class="rounded-xl bg-white text-slate-900 px-5 py-3 font-semibold hover:bg-slate-200 transition">Watch demo</a>
+            <a href="https://github.com/new" target="_blank" class="rounded-xl border border-white/20 px-5 py-3 font-semibold hover:border-cyan-400 hover:text-cyan-300 transition">Star on GitHub</a>
+          </div>
+          <div class="flex items-center gap-4 pt-2 text-sm text-slate-400">
+            <span>⚡ On‑device wake word</span>
+            <span>🔒 Privacy‑first</span>
+            <span>🔋 All‑day battery</span>
+          </div>
+        </div>
+        <div class="relative fade-in" style="animation-delay:.2s; transform: translateY(8px)">
+          <!-- Device mockup card -->
+          <div class="glass rounded-3xl border border-white/10 p-6 shadow-2xl">
+            <div class="rounded-2xl bg-gradient-to-b from-slate-800 to-slate-900 p-6">
+              <div class="flex items-center justify-between">
+                <div class="text-xs text-slate-400">Pulse OS</div>
+                <div class="text-xs text-slate-400">v0.1.0</div>
+              </div>
+              <div class="mt-6 aspect-[4/3] rounded-xl bg-black/60 grid place-items-center">
+                <svg viewBox="0 0 400 300" class="w-full h-full">
+                  <defs>
+                    <linearGradient id="g" x1="0" x2="1">
+                      <stop offset="0%" stop-color="#22d3ee"/>
+                      <stop offset="100%" stop-color="#0ea5e9"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="0" y="0" width="400" height="300" fill="#030712" />
+                  <path d="M0 150 Q 100 80 200 150 T 400 150" stroke="url(#g)" stroke-width="6" fill="none"/>
+                  <circle cx="200" cy="150" r="6" fill="#67e8f9" />
+                  <text x="200" y="190" fill="#9ca3af" font-size="16" text-anchor="middle">Listening… say “Hey Pulse”</text>
+                </svg>
+              </div>
+              <div class="mt-6 flex items-center justify-between">
+                <div class="text-sm text-slate-300">Battery: 92%</div>
+                <button id="micBtn" class="rounded-xl bg-cyan-500 text-slate-900 px-4 py-2 font-semibold hover:bg-cyan-400">Try wake word</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos / social proof (optional placeholders) -->
+  <section aria-label="logos" class="py-10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center opacity-80 text-sm text-slate-400">
+      Open source demo landing page. Replace with your own logos or remove this section.
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-20 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl md:text-4xl font-bold">What Pulse can do</h2>
+        <p class="mt-3 text-slate-300">A lightweight feature set to showcase your wearable agent.</p>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="glass rounded-2xl p-6 border border-white/10">
+          <div class="text-cyan-300 font-semibold">Real‑time voice</div>
+          <p class="mt-2 text-slate-300">On‑device wake word and streaming ASR for snappy commands.</p>
+        </div>
+        <div class="glass rounded-2xl p-6 border border-white/10">
+          <div class="text-cyan-300 font-semibold">Context awareness</div>
+          <p class="mt-2 text-slate-300">Understands location and calendar to suggest timely actions.</p>
+        </div>
+        <div class="glass rounded-2xl p-6 border border-white/10">
+          <div class="text-cyan-300 font-semibold">Agentic actions</div>
+          <p class="mt-2 text-slate-300">Sends texts, sets reminders, controls smart devices via APIs.</p>
+        </div>
+        <div class="glass rounded-2xl p-6 border border-white/10">
+          <div class="text-cyan-300 font-semibold">Privacy by default</div>
+          <p class="mt-2 text-slate-300">Opt‑in cloud sync. Everything else stays on your device.</p>
+        </div>
+        <div class="glass rounded-2xl p-6 border border-white/10">
+          <div class="text-cyan-300 font-semibold">Battery‑friendly</div>
+          <p class="mt-2 text-slate-300">Low‑power DSP pipeline enables all‑day use.</p>
+        </div>
+        <div class="glass rounded-2xl p-6 border border-white/10">
+          <div class="text-cyan-300 font-semibold">Open SDK</div>
+          <p class="mt-2 text-slate-300">Build skills in JavaScript or Python with a tiny API.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="py-20 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold">How it works</h2>
+          <p class="mt-3 text-slate-300">A simple, transparent pipeline.</p>
+        </div>
+        <div class="md:col-span-2 grid sm:grid-cols-3 gap-6">
+          <div class="glass rounded-2xl p-6 border border-white/10">
+            <div class="text-sm uppercase tracking-wider text-slate-400">01</div>
+            <h3 class="mt-2 font-semibold text-cyan-300">Wake & Listen</h3>
+            <p class="mt-2 text-slate-300">Local keyword spots audio, streams to ASR.</p>
+          </div>
+          <div class="glass rounded-2xl p-6 border border-white/10">
+            <div class="text-sm uppercase tracking-wider text-slate-400">02</div>
+            <h3 class="mt-2 font-semibold text-cyan-300">Understand</h3>
+            <p class="mt-2 text-slate-300">LLM parses intent with lightweight context embedding.</p>
+          </div>
+          <div class="glass rounded-2xl p-6 border border-white/10">
+            <div class="text-sm uppercase tracking-wider text-slate-400">03</div>
+            <h3 class="mt-2 font-semibold text-cyan-300">Act</h3>
+            <p class="mt-2 text-slate-300">Skills execute; confirmations are spoken back instantly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo section -->
+  <section id="demo" class="py-20 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-8 items-start">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold">See it in action</h2>
+          <p class="mt-3 text-slate-300">Drop in a YouTube or MP4 link below to show a live demo.</p>
+          <div class="mt-6 aspect-video rounded-2xl overflow-hidden border border-white/10">
+            <!-- Replace src with your own demo video URL -->
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Pulse demo" frameborder="0" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="glass rounded-3xl border border-white/10 p-8">
+          <h3 class="text-xl font-semibold">Try the voice UI</h3>
+          <p class="mt-2 text-slate-300 text-sm">This mock simulates a wake word and a canned response entirely in the browser.</p>
+          <div class="mt-4 flex gap-3">
+            <button id="tryPulse" class="rounded-xl bg-cyan-500 text-slate-900 px-4 py-2 font-semibold hover:bg-cyan-400">Say “Hey Pulse”</button>
+            <button id="stopPulse" class="rounded-xl border border-white/20 px-4 py-2 font-semibold hover:border-cyan-400">Stop</button>
+          </div>
+          <div id="transcript" class="mt-4 min-h-[120px] rounded-xl bg-black/40 p-4 text-slate-300 text-sm">
+            <div class="text-slate-500">Transcript will appear here…</div>
+          </div>
+          <audio id="beep" preload="auto">
+            <source src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Beep-09.ogg" type="audio/ogg" />
+          </audio>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waitlist / signup -->
+  <section id="waitlist" class="py-20 border-t border-white/10">
+    <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold">Get early access</h2>
+      <p class="mt-3 text-slate-300">Join the waitlist and we’ll ping you when dev kits are ready.</p>
+      <!-- For production, wire this up to Formspree, Google Forms, or your backend. -->
+      <form id="signupForm" class="mx-auto mt-6 max-w-xl grid sm:grid-cols-[1fr_auto] gap-3">
+        <input id="email" type="email" required placeholder="you@domain.com" class="w-full rounded-xl border border-white/10 bg-black/40 px-4 py-3 outline-none focus:border-cyan-400" />
+        <button class="rounded-xl bg-cyan-500 text-slate-900 px-5 py-3 font-semibold hover:bg-cyan-400">Join</button>
+      </form>
+      <div id="signupMsg" class="mt-3 text-sm text-slate-400"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20 border-t border-white/10">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold">FAQ</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <details class="glass rounded-2xl p-6 border border-white/10" open>
+          <summary class="font-semibold cursor-pointer">Is this production‑ready?</summary>
+          <p class="mt-2 text-slate-300">This is a demo landing page designed for GitHub Pages and quick customization.</p>
+        </details>
+        <details class="glass rounded-2xl p-6 border border-white/10">
+          <summary class="font-semibold cursor-pointer">How do I customize branding?</summary>
+          <p class="mt-2 text-slate-300">Search for “Pulse” and replace with your product name. Swap colors by changing Tailwind utility classes.</p>
+        </details>
+        <details class="glass rounded-2xl p-6 border border-white/10">
+          <summary class="font-semibold cursor-pointer">Where does the form submit?</summary>
+          <p class="mt-2 text-slate-300">By default it’s client‑side only. Hook up Formspree or a static form endpoint to collect emails.</p>
+        </details>
+        <details class="glass rounded-2xl p-6 border border-white/10">
+          <summary class="font-semibold cursor-pointer">Can I remove Tailwind?</summary>
+          <p class="mt-2 text-slate-300">Yes. Replace utility classes with your own CSS or use a different framework.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-400">
+        <div>© <span id="year"></span> Pulse. All rights reserved.</div>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-cyan-300">Privacy</a>
+          <a href="#" class="hover:text-cyan-300">Terms</a>
+          <a href="https://github.com" target="_blank" class="hover:text-cyan-300">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple mock voice interaction
+    const tryBtn = document.getElementById('tryPulse');
+    const stopBtn = document.getElementById('stopPulse');
+    const transcript = document.getElementById('transcript');
+    const beep = document.getElementById('beep');
+    const micBtn = document.getElementById('micBtn');
+
+    function appendLine(text) {
+      const line = document.createElement('div');
+      line.className = 'mt-2';
+      line.textContent = text;
+      transcript.appendChild(line);
+      transcript.scrollTop = transcript.scrollHeight;
+    }
+
+    function clearTranscript() {
+      transcript.innerHTML = '<div class="text-slate-500">Transcript will appear here…</div>';
+    }
+
+    function simulateConversation() {
+      transcript.innerHTML = '';
+      beep.currentTime = 0; beep.play();
+      appendLine('You: Hey Pulse, text Alex that I\'m running 10 minutes late.');
+      setTimeout(() => appendLine('Pulse: I\'ll text Alex: “Running 10 minutes late.” Send it?'), 900);
+      setTimeout(() => appendLine('You: Yes, send.'), 1800);
+      setTimeout(() => appendLine('Pulse: Sent. Anything else?'), 2600);
+    }
+
+    tryBtn?.addEventListener('click', simulateConversation);
+    stopBtn?.addEventListener('click', clearTranscript);
+    micBtn?.addEventListener('click', simulateConversation);
+
+    // Demo-only form (no backend). Replace with your endpoint (e.g., Formspree)
+    document.getElementById('signupForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('email').value.trim();
+      const msg = document.getElementById('signupMsg');
+      if (!email) { msg.textContent = 'Please enter a valid email.'; return; }
+      localStorage.setItem('pulse_waitlist_email', email);
+      msg.textContent = 'Thanks! You\'re on the list. (Demo only — wire to your backend.)';
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
